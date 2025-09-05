@@ -1,0 +1,204 @@
+*{
+            margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        flex-direction: column;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        form{
+            margin-top: 5px;
+            border: 1px solid black;
+            background-color: rgb(255, 255, 255);
+            padding: 24px;
+            width: 400px;
+            background-color: #ffd6a5;
+        }
+        label{
+            display: flex;
+            padding: 5px;
+            font-weight: bold;
+            flex-direction: row;
+        }
+        .Duvida{
+            padding: 5px;
+             border: 20px;
+        }
+        button{
+            width: 30%;
+            background-color: #ffbf69;
+            padding: 10px;
+            cursor: pointer;
+          margin-left: 240px; 
+          height: 13%;  
+          text-align: center;
+          align-items: center;
+          justify-content: center;
+          display: flex;
+        }
+        button:hover{
+            background-color: #FF9300;
+        }
+        .Div{
+            margin-top: 5px;
+             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #ffbf69;
+    width: 1437px;
+    height:350px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+        }
+        .Caipirinha{
+             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #ffbf69;
+    width: 227px;
+    height:316px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    margin-right: 30px;
+    border: 1px solid black;
+        }
+        .Cerveja{
+             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color:#ffbf69;
+    width: 227px;
+    height:316px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    margin-left: 30px;
+    margin-right: 30px;
+    border: 1px solid black;
+        }
+        .Whisky{
+             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #ffbf69;
+    width: 227px;
+    height:316px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    margin-left: 30px;
+    border: 1px solid black;
+        }
+        .Contato{
+            margin-top: 30px;
+        }
+        .Bebidas{
+            margin-top: 30px;
+            text-align: center;
+        }
+        .Geral{
+               margin-top: 15px;
+             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     background-color: #ffd6a5;
+    border: 2px solid rgb(0, 0, 0);
+    width: 1440px;
+    height: 1559px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+
+        }
+        .rodape{
+  width: 100%;
+  height: 100px;
+  background-color: #ffbf69;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  bottom: 0;
+            min-height: 10;
+            margin-top: auto;
+}
+
+.rodape p{
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+.Tarea{
+    background-color: #ffd6a5;
+}
+header {
+    background-color: #24252a;
+    box-shadow: 0px 3px 10px #464646;
+}
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffbf69;
+  padding: 1rem 3rem;
+  width: 1440px;
+  box-shadow: 0 3px 10px #464646;
+}
+
+
+
+.logo h1 {
+  color: rgb(0, 0, 0);
+  margin: 0;
+  justify-content: left;
+  margin-right: 1250px;
+}
+.nav-dropdown {
+  position: relative;
+  display: inline-block;
+  margin-left: 1000px;
+}
+.dropbtn {
+  background-color: #ffbf69;
+  color: rgb(0, 0, 0);
+  font-size: 25px;
+  border: none;
+  cursor: pointer;
+  padding: 10px 15px;
+  font-weight: bold;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  background-color: #fff;
+  min-width: 180px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.dropdown-content a {
+  color: #24252a;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+  font-weight: 500;
+}
+.dropdown-content a:hover {
+  color: #000;
+}
+.nav-dropdown:hover .dropdown-content {
+  display: block;
+}
